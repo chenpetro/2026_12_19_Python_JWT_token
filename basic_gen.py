@@ -18,7 +18,7 @@ header = {
 payload = {
     "username": "testuser",
     "age": 333,
-    "exp": int(time.time()) + 60 + 2
+    "exp": int(time.time()) + 60 * 60
 }
 
 encoded_token = jwt.encode(payload=payload, key=SECRET_KEY, algorithm=header["alg"], headers=header)
